@@ -1,0 +1,20 @@
+✔ Categorías | crear, leer, renombrar y eliminar (18.487666ms)
+✔ Productos | CRUD completo y control de versiones (5.13404ms)
+✔ Integridad | código repetido, categoría en uso y saldo positivo (2.753836ms)
+✔ Validación | rechaza precio negativo, fracciones inválidas y cambios directos de saldo (3.444863ms)
+✔ Movimientos | decimales, autor, saldo inicial e historial tras eliminar (4.370844ms)
+✔ Movimientos | evita sobregiros y doble registro (3.285875ms)
+✔ Búsqueda | filtra por ubicación, nombre, código, categoría y existencias (5.11402ms)
+✔ Permisos | acceso privado, empleado, suspensión y bloqueo de escritura externa (6.481254ms)
+✔ Acceso local | creación única, contraseña incorrecta, inicio y cierre de sesión (319.768411ms)
+✔ Persistencia | conserva existencias al cerrar y reabrir SQLite (19.079515ms)
+✔ Accesos locales | listado, alta, cambio de clave, suspensión y reactivación (295.407184ms)
+✔ Controles de entrada | solicitudes mal formadas y rutas inexistentes (4.980119ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 965.195645

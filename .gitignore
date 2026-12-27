@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.sites-runtime/
+.env*
+datos/
+*.sqlite*
+*.log
+.DS_Store
+evidencias/
+
+Respaldo-*/
+*.bak
+*.zip

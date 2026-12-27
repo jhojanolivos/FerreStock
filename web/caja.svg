@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 194" fill="none" stroke="#163a3b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+ <pattern id="rayado" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M1 0v5" stroke-width="1.2"/></pattern>
+ <pattern id="puntos" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".75" fill="#77928a" stroke="none"/></pattern>
+</defs>
+<path d="M28 166h284m-251 8h72m55 0h89" stroke="#97a9a3" stroke-width="1.2"/>
+<path d="M51 48h232v102H51z" stroke="none" fill="url(#puntos)"/>
+<g stroke="#6e8b83" stroke-width="1.3"><path d="M36 90h10m-5-5v10m236-52h12m-6-6v12M75 33h8m-4-4v8m179 35h8m-4-4v8"/></g>
+<path fill="#b9d3c9" d="M75 101 88 66q1-5 8-5h146q7 0 8 5l13 35z"/>
+<path d="m84 97 10-28h149l10 28" fill="url(#rayado)"/>
+<g transform="rotate(-26 115 93)">
+ <path fill="#fdfdf8" d="M109 117V58a19 19 0 0 1 2-35v18l10 5 10-5V23a19 19 0 0 1 2 35v59Z"/>
+ <path d="M116 99V62h10v37M105 33q-6 10 4 17" stroke-width="1.5"/>
+</g>
+<g transform="rotate(18 191 100)">
+ <path fill="#ffc346" d="M176 104V36h17v68z"/><path d="M181 44v49m7-42v49" stroke-width="1.25"/>
+ <path fill="#fdfdf8" d="M157 19h37q19 0 33 16-15-6-25 1l-7 4h-38l-3 4h-10V16h10Z"/>
+ <path d="M157 19v21m-5-20v20m22-14h17m-14 5h12" stroke-width="1.5"/>
+</g>
+<g transform="rotate(29 225 92)">
+ <path d="M220 72V42l-3-5 2-14h8l2 14-3 5v30" fill="#fff"/>
+ <path d="M212 67h22v6l-3 3 3 6v31h-22V82l3-6-3-3z" fill="#ffc346"/>
+ <path d="M215 74h16m-12 9v15m7-15v15" stroke-width="1.6"/>
+</g>
+<path d="M67 98h204v14H67z" fill="#ffc346"/>
+<path d="M73 112h192v48q0 6-6 6H79q-6 0-6-6Z" fill="#f9b737"/>
+<path d="M237 112h28v48q0 6-6 6h-22z" fill="url(#rayado)"/>
+<path d="M237 98h34v14h-34z" fill="#d99418"/>
+<path d="M80 158h149M76 104h151" stroke="#fff5c8" stroke-width="2.5"/>
+<path d="M133 99V85q0-6 6-6h42q6 0 6 6v14h-8V87h-38v12z" fill="#193c3b"/>
+<path d="M98 105h18v22H98zm99 0h18v22h-18z" fill="#fdfdf8"/>
+<path d="M98 114h18m81 0h18M104 120h6m93 0h6"/>
+<path d="M143 136h34m-34 7h34m-34 7h34" stroke-width="3"/>
+<g fill="#fdfdf8"><path d="m45 148 10 0 6 9-6 9H45l-6-9z"/><circle cx="50" cy="157" r="4"/>
+<path d="m282 142 13 0 7 12-7 12h-13l-7-12z"/><circle cx="288.5" cy="154" r="5"/></g>
+</svg>

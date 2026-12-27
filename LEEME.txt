@@ -1,0 +1,8 @@
+FerreStock | Inicio local con Node.js 24
+
+Abre Iniciar FerreStock.cmd y visita http://127.0.0.1:3000.
+En una instalación existente usa tus credenciales. En una copia nueva sin
+datos crea el administrador. La carga de práctica es opcional y requiere
+un inventario vacío. Consulta README.md para compilar o importar el lote.
+Con el servidor detenido, respalda datos/ antes de cambiar de equipo.
+No publiques la base ni los respaldos.

@@ -1,0 +1,134 @@
+# Referencia | categoría | zona
+# Artículo | unidad | precio en COP | mínimo | saldo final
+@TOR|Tornillería y fijaciones|A1
+Tornillo drywall punta fina 6 × 1 pulg|und|80|300|1460
+Tornillo autoperforante 8 × 1/2 pulg|und|150|200|185
+Tornillo para madera 8 × 1½ pulg|und|180|150|730
+Perno hexagonal galvanizado 3/8 × 2 pulg|und|1400|30|84
+Tuerca hexagonal zincada 3/8 pulg|und|350|50|212
+Arandela plana galvanizada 1/4 pulg|und|120|100|345
+Chazo plástico de expansión 1/4 pulg|und|200|120|0
+Puntilla con cabeza 2 pulg|kg|8200|5|18.75
+Remache de aluminio 1/8 × 1/2 pulg|und|120|100|426
+Anclaje de cuña 3/8 × 3 pulg|und|3200|16|32
+@HER|Herramientas manuales|B1
+Martillo de uña de 16 oz con mango de fibra|und|32900|4|12
+Alicate universal de 8 pulg|und|27800|4|9
+Destornilladores de pala y estrella, 6 piezas|juego|36900|3|7
+Llave ajustable de 10 pulg|und|45800|3|2
+Flexómetro engomado de 5 m|und|18600|6|23
+Nivel de aluminio de 24 pulg|und|37500|3|6
+Serrucho de carpintería de 20 pulg|und|34500|2|5
+Pinza de presión curva de 10 pulg|und|31500|3|8
+Llaves combinadas de 8 a 19 mm, 12 piezas|juego|98900|2|4
+Bisturí de seguridad con hoja de 18 mm|und|9500|5|17
+@ELE|Electricidad e iluminación|C1
+Cable de cobre THHN 12 AWG negro|m|4200|30|86.5
+Cable de cobre THHN 14 AWG blanco|m|2900|30|24.5
+Cable dúplex 2 × 16 AWG|m|3600|20|57.25
+Tomacorriente doble con polo a tierra 15 A|und|11900|8|36
+Interruptor sencillo de sobreponer|und|7400|6|19
+Bombillo LED luz día de 9 W|und|7200|12|58
+Cinta aislante negra de 18 mm × 18 m|rollo|5600|10|39
+Interruptor termomagnético monopolar 20 A|und|21800|4|0
+Caja eléctrica rectangular de PVC 2 × 4 pulg|und|2300|12|41
+Extensión eléctrica encauchetada de 5 m|und|42800|3|8
+@HID|Plomería y PVC|C2
+Tubo PVC presión 1/2 pulg RDE 9 de 3 m|und|18900|8|28
+Tubo PVC sanitario 2 pulg de 3 m|und|32700|6|11
+Codo PVC presión 90° de 1/2 pulg|und|1200|20|73
+Unión PVC presión 3/4 pulg|und|1750|15|9
+Tee PVC presión 1/2 pulg|und|1950|12|36
+Válvula de bola PVC de 1/2 pulg|und|11300|5|17
+Cinta de teflón de 1/2 pulg × 10 m|rollo|2800|15|53
+Soldadura líquida PVC de 118 ml|und|21500|4|9
+Sifón flexible para lavamanos de 1¼ pulg|und|13700|5|5
+Llave terminal para manguera de 1/2 pulg|und|23400|4|13
+@PIN|Pinturas y acabados|D1
+Vinilo blanco mate tipo 1 para interiores|gal|82900|5|18
+Vinilo blanco tipo 2 para cielorrasos|gal|53500|4|11
+Esmalte sintético negro brillante|gal|99600|3|6
+Anticorrosivo gris para metal|gal|87400|3|1
+Disolvente para pintura a granel|L|9600|10|26.5
+Brocha de cerda mixta de 2 pulg|und|8900|8|32
+Rodillo antigoteo de 9 pulg con mango|und|18900|6|15
+Cinta de enmascarar de 24 mm × 40 m|rollo|8200|10|0
+Espátula de acero flexible de 3 pulg|und|6900|4|14
+Masilla para interiores de 1 kg|und|9800|6|26
+@CON|Construcción y obra gris|Bodega
+Cemento gris de uso general, bulto de 50 kg|und|38900|15|57
+Cemento blanco, bolsa de 5 kg|und|18900|5|13
+Estuco plástico, cuñete de 25 kg|und|62800|4|8
+Pegante cerámico gris, bulto de 25 kg|und|31900|8|6
+Boquilla blanca para juntas, bolsa de 2 kg|und|15400|6|17
+Yeso para construcción a granel|kg|2200|15|43.5
+Alambre negro recocido calibre 18|kg|8900|10|24.75
+Varilla corrugada de 3/8 pulg × 6 m|und|21900|10|38
+Malla electrosoldada de 4 mm por corte|m²|12800|8|19.5
+Plástico negro calibre 6 de 4 m de ancho|m|6900|12|33.25
+@COR|Corte, perforación y abrasivos|B2
+Disco de corte para metal de 4½ pulg|und|4900|15|65
+Disco diamantado segmentado de 4½ pulg|und|25900|4|7
+Disco de desbaste para acero de 7 pulg|und|13700|6|4
+Broca HSS para metal de 1/8 pulg|und|5300|8|27
+Broca para concreto de 1/4 pulg|und|7200|8|19
+Broca de paleta para madera de 3/4 pulg|und|12800|3|0
+Lija para madera grano 120, hoja de 9 × 11 pulg|und|1800|20|84
+Lija al agua grano 400, hoja de 9 × 11 pulg|und|2300|15|44
+Segueta bimetálica de 12 pulg y 24 dientes|und|7100|8|22
+Punta de atornillar PH2 de 50 mm|und|4900|8|33
+@SEG|Seguridad industrial|E1
+Guantes de carnaza para trabajo pesado|par|14500|6|23
+Guantes de nitrilo con dorso tejido talla L|par|9700|8|42
+Gafas de seguridad transparentes antiempañantes|und|11200|6|17
+Casco de seguridad blanco con ratchet|und|33900|3|7
+Protector auditivo de inserción con cordón|par|4300|10|9
+Respirador para partículas N95|und|7500|10|37
+Chaleco reflectivo naranja talla L|und|18500|4|12
+Botas de caucho negras talla 40|par|47800|2|5
+Careta de protección facial transparente|und|32900|3|0
+Tapabocas desechables, caja de 50 unidades|caja|14900|3|8
+@CER|Cerrajería y herrajes|A2
+Candado de latón de 40 mm|und|28700|5|17
+Candado de acero de 60 mm con arco largo|und|51900|3|6
+Cerradura de pomo para alcoba|und|44900|3|9
+Cerradura de sobreponer derecha de 80 mm|und|87500|2|4
+Bisagra zincada de 3 pulg con tornillos|par|8900|8|36
+Pasador de seguridad de 4 pulg|und|10600|6|4
+Corredera telescópica para cajón de 40 cm|par|19500|5|11
+Manija en acero para mueble de 96 mm|und|7800|8|26
+Escuadra metálica reforzada de 6 pulg|und|6800|8|39
+Cadena galvanizada de 3/16 pulg|m|11700|8|17.5
+@ADH|Adhesivos y sellantes|D2
+Silicona transparente antihongos de 280 ml|und|17900|8|28
+Sellador de poliuretano gris de 300 ml|und|32900|5|12
+Pegante instantáneo de 20 g|und|8700|8|34
+Adhesivo epóxico de dos componentes de 25 ml|und|21800|4|4
+Colbón para madera de 500 g|und|12400|5|13
+Cinta doble faz de 19 mm × 2 m|rollo|10900|6|22
+Cinta americana gris de 48 mm × 10 m|rollo|14800|5|15
+Espuma expansiva de poliuretano de 500 ml|und|29600|3|0
+Impermeabilizante acrílico blanco|gal|89900|3|7
+Masilla epóxica en barra de 56 g|und|14600|4|11
+@JAR|Jardinería y riego|Patio
+Manguera reforzada para jardín de 1/2 pulg|m|4800|15|48.75
+Acople rápido para manguera de 1/2 pulg|und|6900|6|23
+Pistola de riego de siete funciones|und|26400|3|9
+Abrazadera metálica sinfín de 1/2 a 3/4 pulg|und|1900|15|66
+Pala redonda con cabo de madera|und|48500|3|7
+Rastrillo metálico de 14 dientes|und|35900|2|4
+Tijera de poda de 8 pulg|und|29800|3|1
+Aspersor de impulso con estaca|und|34500|2|6
+Cuerda de polipropileno de 6 mm|m|1500|20|69.5
+Malla plástica para cerramiento de jardín|m²|8400|10|25.75
+@MOT|Herramientas eléctricas|Vitrina
+Taladro percutor de 1/2 pulg y 650 W|und|189900|2|6
+Pulidora angular de 4½ pulg y 850 W|und|215900|2|5
+Atornillador inalámbrico de 12 V con cargador|und|246000|2|3
+Caladora de velocidad variable de 600 W|und|239900|2|1
+Lijadora orbital de 1/4 de hoja y 220 W|und|169900|1|4
+Rotomartillo SDS Plus de 800 W|und|398000|1|2
+Sierra circular de 7¼ pulg y 1400 W|und|359000|1|0
+Pistola de calor de 1800 W|und|119900|2|5
+Multímetro digital con puntas de prueba|und|54900|3|8
+Cautín tipo lápiz de 40 W|und|22500|3|7
